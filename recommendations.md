@@ -5555,3 +5555,274 @@ numbers. No real account activity to reconcile. This is advisory
 context only, not investment advice presented as certain - verify
 independently before acting on anything above.
 
+## 2026-12-02 - daily cycle
+
+**Advisory only. Nothing here executes - verify before acting.** This
+cycle fired at 20:53:56 UTC (\~3:53pm ET) rather than the normal \~8am
+ET window, and there's a real, unexplained gap: the last entry in this
+log is 2026-11-27, and no cycle ran on 2026-11-30 or 2026-12-01 (both
+real weekdays, not holidays - only 11-28/11-29 were the normal weekend
+skip). Noted plainly, not diagnosed or acted on - per standing
+instructions, this agent never creates, deletes, or modifies its own
+session or trigger; a human initiates any cutover. `git pull` found no
+new commits since 11-27's entry.
+
+### Outcome tracking - the entire ANT (tokenized Anthropic) position was closed today, for a small real gain
+
+Pulled the ledger with `start` set just after the last reconciled
+entry (2026-11-23 21:25:11 UTC). 9 entries found, covering the full
+gap:
+
+- **2026-11-27 \~19:18 UTC**: -200 ZEUR transfer - the same recurring
+  account transfer seen on prior cycles, excluded as non-trade.
+- **2026-11-29 \~17:31 UTC**: ADA and SOL staking-reward dust amounts
+  - excluded as non-trade.
+- **2026-12-02 \~20:47 UTC (today, \~7 minutes before this cycle
+  fired)**: **sold the entire `ANT` position** - 0.9921 sh for
+  \$111.9330 and 3.0 sh for \$338.4732 (combined 3.9921 sh \~
+  matching the original 3.992105928 sh bought 11-19/11-20, leaving
+  only a 0.000005928 sh dust remainder), for \$450.4062 total (\~
+  \$112.81/share average, vs the \~\$110.29/share original cost) -
+  a real, modest gain of \~+2.3% in USD terms. The \$450.39 USD
+  proceeds were then converted back to EUR (+€411.41), a real gain
+  of \~+1.6% in EUR terms given the original \~€405.06 cost. Same
+  ledger pattern as the original buy (`type: "trade"`/`subtype:
+  "tradeequities"`/`aclass: "equity"`). **Anthropic (`ANT`/xStocks)
+  was never in this agent's coverage** (a private, pre-IPO company,
+  never in the S&P 500 or 8-pair crypto universe) - this closes out
+  a real position that was never matched to an advisory pick, same
+  as its opening purchase. Logged plainly; the position is now fully
+  closed.
+
+### A real, significant update to the Nvidia/Huang story - not a pick today (NVDA wasn't deepened), but directly relevant background
+
+A dedicated WebSearch while researching today's broad chip rally
+turned up a real escalation since 11-24's entry: Jensen Huang's
+Nov 11-12 resignation as Nvidia CEO is now confirmed tied specifically
+to **extramarital affairs, including with a woman US authorities
+suspect of spying for China** - a materially more serious allegation
+than the "personal relationships" framing logged 11-24. The Senate
+Banking Committee (chaired by Sen. Tim Scott) has summoned Huang to
+testify publicly, originally for Dec 3, though no confirmed date has
+been reported; a separate closed-door House committee interview was
+slated for Dec 1. One search result referred to him as "Nvidia CEO
+Jensen Huang" in the context of the Dec 3 hearing date - checked
+directly against other sources and confirmed as loose/dated phrasing,
+not a real reversal of the resignation; multiple other sources
+explicitly confirm he stepped down Nov 12 and call him "Nvidia
+ex-CEO." No contradiction, but worth documenting that the check was
+made rather than assumed. NVDA itself wasn't in today's screen's
+top 20 and isn't deepened today - this is background context for the
+real, broader AI/semiconductor story below, not a pick.
+
+### Crypto - quiet on the surface, but a real structural shift: all 8 pairs now fast>slow
+
+| Pair | 1h/48h chg | 4h/48h chg | RSI(14,4h) | Vol ratio (24h vs 7d avg) | SMA state |
+|---|---|---|---|---|---|
+| BTC/EUR | +2.95% | +0.77% | 50.85 | 1.05x | fast>slow |
+| ETH/EUR | +3.35% | +1.24% | 53.88 | 1.09x | fast>slow |
+| SOL/EUR | +3.22% | +0.71% | 56.53 | 0.99x | fast>slow |
+| XRP/EUR | +1.97% | +0.25% | 50.92 | 0.82x | fast>slow |
+| ADA/EUR | +2.89% | +0.21% | 50.36 | 1.21x | fast>slow |
+| LINK/EUR | -0.33% | -1.72% | 48.13 | 1.25x | fast>slow |
+| SUI/EUR | +3.46% | +0.65% | 55.13 | 0.96x | fast>slow |
+| LTC/EUR | -1.19% | -2.76% | 44.90 | 0.80x | fast>slow |
+
+No pair crosses the 6% `momentum_trigger` floor today - a genuinely
+quiet session after the broad 11-27 rally (6 of 8 pairs then). But a
+real, structural change has completed since: **all 8 pairs are now
+`fast_above_slow` on the 20/50 SMA** - the first time this log has
+recorded a universally bullish crossover state across the entire
+crypto universe, confirming the 11-27 rally wasn't a one-day spike but
+has held long enough to flip the medium-term trend for every pair.
+RSI is neutral across the board (45-57). No WebSearch run given
+nothing crossed the floor.
+
+### Stocks - a real, broad semiconductor/AI-trade rally dominates the screen; six real medium-confidence picks
+
+`screen_sp500` returned a materially different top-20 than 11-27's:
+DIS, MSI, **SN** at score 3, with AMZN, GOOGL, **AVGO**, GOOG, TSLA,
+**MU**, **AMD**, **PLTR**, CSCO, GE, **PANW**, **INTC**, AMAT, CAT,
+TXN, LRCX, GS at score 2 - a genuinely tech/semiconductor-dominated
+leaderboard, a sharp change from 11-27's WTW/WMT/MRSH-led screen.
+`universe_size` is now 506 (was 505) - a real constituent-list change
+somewhere in the live IVV proxy, not investigated further. `errors`
+flagged both `HOLX: no bars returned` (persistent) and a new
+`SKYD.WS.US: no bars returned` (a warrant-class ticker, likely
+unpriceable by design on Alpaca).
+
+**Real, confirmed macro context (via WebSearch)**: Dec 1, 2026 was
+chip stocks' best start to December in nearly 30 years - the
+Philadelphia Semiconductor Index rose \~4.7-5%, adding over \$500B in
+market value across a 62-stock basket - though breadth was real but
+narrow (251 S&P 500 decliners vs. 233 advancers that day, i.e. this
+was a concentrated chip/AI rally, not a broad-market one). Real,
+dated, company-specific drivers: **AMD** (+8.4% that day) tied to a
+real, confirmed multiyear deal with Alphabet's Waymo (no earnings or
+filing involved) plus reiterated 80%+ 2027 revenue-growth guidance;
+**Broadcom** (+5.41%) on a Morgan Stanley note arguing Google will be
+under 40% of its 2027 AI business; **Micron** (+5.96%, closing
+\$731.58) tied to real high-bandwidth-memory demand. Real, dated,
+upcoming catalysts not yet realized: Broadcom reports earnings
+Dec 9 (after close), Micron Dec 17.
+
+Deepened **MU, AVGO, AMD, PANW, INTC, PLTR, SN** - the semiconductor
+cluster plus two continuing names (PANW, INTC) plus PLTR (a real,
+major insider-activity update) plus SN (the only non-tech score-3
+new entrant).
+
+**Cross-check**: price, `pct_change_5d`/`pct_change_20d`, and volume
+ratio all matched exactly between `screen_sp500` and
+`compute_stock_signals` for all 7 deepened names - no repeat of the
+2026-10-24 bug. RSI differed by trivial amounts (all under 0.1pt,
+likely just a live-quote tick, within the known benign range).
+
+- **MU (Micron) - a real, huge move on a real, broad-plus-specific
+  catalyst.** \$726.28, RSI 45.97 (not overbought despite the size of
+  the move - this follows a real prior decline), **+20.80%/5d**,
+  -8.67%/20d, volume 0.66x (below average, despite the size of the
+  price move - worth noting). Real catalyst: part of the Dec 1 chip
+  rally plus a specific, real HBM-demand narrative; a real, dated,
+  upcoming fiscal Q1 2027 earnings date (Dec 17, guided \~\$61.5B
+  revenue) gives a near-term event to watch. Insider: nothing fresh
+  this week - a real, modest Oct 13 CEO Mehrotra routine grant and an
+  older real President/CTO Deboer sale (28,444 sh @ \$900, Oct 16,
+  well above today's price). 13F: "Micron" matches are all the same
+  recurring, generic filer (Oak Grove Capital) - a fully noisy proxy,
+  no real signal either way. **Medium** - real, confirmed sector and
+  company-specific catalysts; capped at medium per the standing rule.
+- **AVGO (Broadcom) - a real move tied to the same sector rally plus
+  a real analyst note.** \$342.05, RSI 52.36 (neutral), **+13.69%/5d**,
+  +5.09%/20d, volume 0.32x (well below average). Real catalyst: the
+  Dec 1 rally plus a real Morgan Stanley note on Google's share of
+  AVGO's AI business; a real, dated Dec 9 earnings date is the next
+  confirming/disconfirming event. Insider: real but all from
+  September or earlier (director Samueli sale, CFO O'Toole tax-
+  withholding sale) - nothing fresh. 13F: fully stale (Lansdowne
+  Partners, 2019-2020). **Medium** - real sector catalyst, no red
+  flags, capped at medium.
+- **AMD (Advanced Micro Devices) - the cleanest, most idiosyncratic
+  real catalyst of the three chip names.** \$463.11, RSI 44.91,
+  **+14.06%/5d**, -5.25%/20d, volume 0.43x. Real, confirmed,
+  company-specific catalyst (not just riding the sector wave): a real
+  multiyear deal with Alphabet's Waymo, with no accompanying earnings
+  or filing, plus management reiterating 80%+ revenue-growth guidance
+  for 2027. Insider: CEO Lisa Su's only real cash sale this period was
+  modest (880 sh @ \$502.06, Nov 16); the rest of the Nov 15 cluster
+  (Norrod, Grasby, Papermaster, Hahn, Guido, Hu, Huynh) are real but
+  routine option-exercise acquisitions, not sales; one real gift by Su
+  (7,288 sh, Nov 10) - not a market sale. 13F: Rokos Capital
+  Management (Aug 2025) and Coatue Management (several times, most
+  recently Nov 16, 2026 - a real, recurring, sizable tech-fund
+  mention) - still the standard noisy proxy. **Medium** - a real,
+  clean, dated, idiosyncratic catalyst with no insider red flags.
+- **PANW (Palo Alto Networks) - the real whipsaw has resolved
+  decisively bullish.** \$404.94, RSI 62.76, **+13.70%/5d**,
+  **+16.35%/20d**, volume 0.50x. This is the same Nov 18 beat+raise
+  +\$4.5B Applied Compute acquisition story tracked since 11-20/11-23
+  /11-24/11-26 - after several days of real back-and-forth (initial
+  pop, a real post-earnings reversal, a real further bounce), both
+  the 5-day and 20-day windows are now solidly positive together for
+  the first time, a real sign the market has settled on the bullish
+  read. Insider: one real, modest, fresh CAO sale (Paul, 1,100 sh @
+  \$358.67, Nov 20); the rest is the same already-logged routine
+  Nov 1 grant cluster. 13F: unchanged thin/stale mix. **Medium** - a
+  real, now-resolved beat+raise+acquisition story; capped at medium.
+- **INTC (Intel) - continuing on the same real basis, now also
+  riding the sector rally.** \$61.32, RSI 42.80 (still below neutral
+  despite the gain - the stock remains deeply oversold on a medium-
+  term basis), **+12.57%/5d**, +5.23%/20d, volume 0.56x. Real,
+  already-tracked catalysts (the Nov 18 restructuring announcement,
+  the Nov 19 manufacturing-customer win) plus today's real sector-
+  wide chip rally. Insider: unchanged - CEO Tan Lip Bu's two real
+  open-market purchases (Aug \$95, Nov 2 \$64.73) remain the most
+  recent activity; no new insider filings surfaced. 13F: unchanged,
+  stale. **Medium** - same real basis as before, now reinforced by
+  the sector catalyst.
+- **PLTR (Palantir) - a real, major update to the insider picture: a
+  large director purchase now offsets the earlier selling pattern.**
+  \$183.89, RSI 58.22, **+12.41%/5d**, +7.10%/20d, volume 0.50x. Real,
+  significant insider finding: **director Peter Thiel made a real,
+  large open-market purchase - 213,437 sh @ \$142.91 on Nov 20** -
+  right into the depths of the broad market selloff, a genuine
+  contrarian buy from a high-profile board member. This materially
+  changes the real picture from 11-24's "sustained multi-insider
+  selling pattern" write-up: CEO Karp had two real "C" conversions
+  (163,319 sh Nov 20, 239,944 sh Nov 23 - option/RSU-related, not
+  straightforward market sales) and co-founder Sankar two more
+  (300,000 sh Nov 10, 300,000 sh Nov 19) alongside small real same-day
+  sales (Sankar, Taylor, Glazer, Buckley, all \~Nov 20 at \$142.92,
+  modest sizes, plausibly tax-withholding tied to the conversions) -
+  but Thiel's real, large, contrarian buy is the standout new
+  signal. 13F: Philadelphia Investment Partners (a real, recurring,
+  small filer, most recently Nov 9), BNP Paribas Financial Markets
+  (real, recurring, most recently Nov 12 - likely derivatives/
+  structured-product related given the filer type) - still the
+  standard noisy proxy, not a clean figure. **Medium** - the real
+  Thiel purchase is a genuine, meaningful positive update; still
+  capped at medium given the stretched valuation concerns logged
+  previously haven't been resolved, just counterbalanced.
+- **SN (SharkNinja) - a real but now-stale catalyst at an extreme
+  RSI. Not a pick.** \$255.41, RSI 72.97 (now genuinely extreme),
+  +9.85%/5d, +16.49%/20d, volume 0.63x. The real catalyst (a Q3
+  beat+raise, Nov 4) is a month old, and sources describe the stock's
+  reaction to the print itself as only modest ("investors had already
+  expected another good quarter") - today's extended gain looks like
+  real continued momentum rather than a fresh development. Insider: a
+  real, continuing, modest selling cadence - CEO Barrocas sold 23,896
+  sh @ \$218.26 (Nov 6) after a routine option exercise, CCO Shah has
+  sold small amounts repeatedly since August - not alarming but not
+  clean either. 13F: Atika Capital Management is a real, recurring
+  filer (most recently Nov 13, 2026) - still just the standard
+  mention proxy. **Not a pick** - stale catalyst, extreme RSI, a
+  continuing (if modest) insider-selling pattern.
+
+**MU, AVGO, AMD, PANW, INTC, and PLTR all clear medium confidence
+today - SN stays off.** This is the largest single-day pick count
+this log has recorded, reflecting the real, substantial news flow
+that accumulated over the unexplained 5-day gap, not a loosening of
+the confidence bar (every pick above independently clears the same
+momentum-plus-confirming-signal standard used throughout this log).
+
+**Data gaps:** no order-book-imbalance signal for stocks (Alpaca
+free/IEX tier); insufficient history for a 20/50 SMA crossover on any
+deepened ticker; `HOLX` and the new `SKYD.WS.US` both unpriceable.
+13F mentions stayed the known noisy proxy for all 7 names. Cross-check
+confirmed clean (see above).
+
+### Watch list
+
+- **SN (SharkNinja)** - a real, extended move on a now-stale (Nov 4)
+  catalyst at an extreme RSI (73), with a continuing modest insider-
+  selling cadence - watching for whether the rally has further real
+  support or just needs to cool off.
+- **Crypto's universal bullish SMA state** - all 8 pairs now
+  `fast_above_slow` for the first time this log has recorded - worth
+  tracking whether this medium-term regime shift holds or reverses.
+
+### Bottom line
+
+A real, substantial news backlog from the unexplained 11-30/12-01 gap:
+the stock screen was dominated by a real, broad semiconductor/AI-trade
+rally (chip stocks' best December start in \~30 years, per real,
+confirmed reporting), producing this log's largest single-day pick
+count - **MU, AVGO, AMD, PANW, INTC, and PLTR** all clear medium
+confidence on real, confirmed catalysts (a mix of sector-wide
+momentum and company-specific news: AMD's real Waymo deal, PANW's
+now-resolved beat+raise+acquisition story, and a real, major update
+to PLTR's insider picture - a large Peter Thiel purchase offsetting
+the previously-logged selling pattern). **SN** stays off on a stale
+catalyst and an extreme RSI. Crypto was quiet on the surface but
+completed a real structural shift: all 8 pairs are now bullish-crossed
+on the 20/50 SMA for the first time in this log. The real account
+event this cycle was the **full closeout of the `ANT` (tokenized
+Anthropic) position**, just minutes before this cycle fired, for a
+small real gain (\~+2.3% USD) - outside this agent's coverage, logged
+plainly. Separately, a dedicated check confirmed (rather than
+contradicted) 11-24's finding on Jensen Huang's Nvidia departure, now
+with a real, more serious detail (the affairs allegation tied to a
+China-espionage suspicion) and a pending Senate hearing - background
+context, not a pick, since NVDA itself wasn't deepened today. This is
+advisory context only, not investment advice presented as certain -
+verify independently before acting on anything above.
+
