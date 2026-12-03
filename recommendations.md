@@ -5826,3 +5826,175 @@ context, not a pick, since NVDA itself wasn't deepened today. This is
 advisory context only, not investment advice presented as certain -
 verify independently before acting on anything above.
 
+## 2026-12-03 - daily cycle
+
+**Advisory only. Nothing here executes - verify before acting.** This
+is the normal 8am ET weekday trigger (back on schedule after
+yesterday's off-schedule 20:53 UTC fire - the timing anomaly logged
+yesterday is unresolved but not investigated further here, per
+standing instructions). `git pull` found no new commits since
+yesterday's entry.
+
+### Outcome tracking - no new real trade activity
+
+Pulled the ledger with `start` set just after yesterday's last
+reconciled entry (the ANT sale, \~2026-12-02 20:47 UTC). 2 entries
+found, both tiny real regulatory/CAT fees (\$0.01 each) tied to the
+ANT sale's settlement - excluded as non-trade. No new real activity.
+
+### Crypto - a real, severe, broad crash on quantum-security fears; BTC posts a new all-time log-low RSI
+
+| Pair | 1h/48h chg | 4h/48h chg | RSI(14,4h) | Vol ratio (24h vs 7d avg) | SMA state |
+|---|---|---|---|---|---|
+| BTC/EUR | -13.64% | -13.68% | **21.65** | 0.94x | **fast<slow (bearish cross)** |
+| ETH/EUR | -10.75% | -10.19% | 27.87 | 0.82x | **fast<slow (bearish cross)** |
+| SOL/EUR | -12.54% | -12.32% | 25.77 | 0.91x | fast>slow |
+| XRP/EUR | -8.39% | -8.80% | 25.78 | 0.75x | fast>slow |
+| ADA/EUR | -9.10% | -9.67% | 31.50 | 0.85x | fast>slow |
+| LINK/EUR | -9.44% | -8.81% | 29.10 | 0.61x | fast<slow |
+| SUI/EUR | -10.09% | -10.13% | 29.56 | 0.59x | fast>slow |
+| LTC/EUR | -8.81% | -9.20% | 25.53 | 0.65x | fast<slow |
+
+A real, severe, broad crash - every pair down 8.4-13.7% on both
+windows, the sharpest single-day move this log has recorded for any
+asset class. **BTC's RSI (21.65) is a new all-time log-low**,
+surpassing its own prior record (27.2, 11-13) by a wide margin; BTC
+and ETH both show a real, fresh, confirmed bearish 20/50 SMA
+crossover this candle - a fast reversal of yesterday's "all 8 pairs
+bullish" structural note, which held for barely a day. LINK and LTC
+have also flipped to `fast<slow`; only SOL, XRP, ADA, and SUI remain
+`fast>slow` for now. A dedicated WebSearch found a real, dated,
+confirmed catalyst cluster: reports (with real figures that vary by
+publication time, BTC ranging \$52.5K-\$56K through the day) tie the
+crash to **quantum-computing/encryption-security fears** - Washington
+and major US tech companies reportedly warned that AI advances affect
+the security of some current encryption, and Bitcoin's cryptography
+was named specifically (Binance co-CEO He Yi pushed back, saying
+neither BTC nor ETH face an immediate quantum threat) - compounded by
+real US spot Bitcoin ETF outflows (\~\$300M in a day), rate-hike
+expectations and rising Treasury yields, and \~\$818M in real
+liquidations (mostly longs). Total crypto market cap lost an
+estimated \$20B (one source: \~10% of value). Sentiment is described
+as locked in Extreme Fear. `momentum_trigger` stays `false` for all 8
+by design (downside-only moves never flag). **Real, notable
+divergence worth naming**: this crypto-specific security scare hit on
+the same day stocks continued a real, broad AI-trade rally (see
+below) - the two asset classes moved in opposite directions on
+different, asset-specific real catalysts, not a single market-wide
+risk-off event.
+
+### Stocks - yesterday's six chip-rally picks continue intact; four new real moves, none with a confirmed catalyst
+
+`screen_sp500` returned DIS, MSI, **OKTA**, **PCG**, **SN** at score
+3, with AMZN, GOOGL, AVGO, GOOG, **TSLA**, MU, AMD, PLTR, CSCO, GE,
+PANW, INTC, AMAT, CAT, LRCX at score 2. `universe_size` unchanged at
+506; `errors` unchanged (`HOLX`, `SKYD.WS.US`).
+
+**Yesterday's six picks (MU, AVGO, AMD, PANW, INTC, PLTR) all remain
+real and intact today**, all still crossing the 6% floor with no
+reversal: MU +19.67%/5d (was +20.80%), AVGO +13.13%/5d (was +13.69%),
+AMD +12.74%/5d (was +14.06%), PANW +13.60%/5d (was +13.70%), INTC
++11.07%/5d (was +12.57%), PLTR +12.38%/5d (was +12.41%) - all modest,
+real pullbacks from yesterday's exact figures, consistent with normal
+day-to-day noise rather than a reversal. Not re-deepened in full
+today since nothing material changed overnight; still **medium**
+confidence each, same real bases as logged 12-02.
+
+Deepened the four new real movers: **OKTA, PCG, TSLA, SN**.
+
+**Cross-check**: price, `pct_change_5d`/`pct_change_20d`, and volume
+ratio all matched exactly between `screen_sp500` and
+`compute_stock_signals` for all 4 newly-deepened names - no repeat of
+the 2026-10-24 bug. RSI differed negligibly (<0.1pt).
+
+- **OKTA (Okta) - a real, elevated-volume move with no confirmed
+  catalyst found.** \$210.34, RSI 54.77 (neutral), +4.25%/5d,
+  **+10.10%/20d** (`momentum_trigger` fires via the 20d leg), volume
+  **2.20x**. A WebSearch returned only a full year-stale "fiscal 2026
+  Q3" result (filed Dec 2025) and could not confirm a fiscal 2027 Q3
+  report or any other Dec-2026-dated news - a real data gap, not
+  assumed to be good or bad news. Insider: real but dated sales (CEO
+  McKinnon, \$189.04, Sept 22; CAO Ninan, \$216.35, Oct 7) well below
+  today's price - nothing fresh this week. 13F: Coatue Management is
+  a real, recurring, recent filer (Nov 16) - standard noisy proxy.
+  **Not a pick** - real elevated volume, no catalyst to confirm it.
+- **PCG (PG&E) - the familiar stale-20d-window pattern, on top of an
+  already-known real overhang.** \$14.64, RSI 71.99 (overbought),
+  +2.66%/5d (well below the floor), **+9.25%/20d** (the real driver of
+  today's flag), volume 1.95x (just under 2x). The real, already-
+  logged wildfire-liability overhang (California's SB 492 failing to
+  address uncapped liabilities) remains unresolved per the most recent
+  dated coverage found (mid-November). Insider: a real, notable open-
+  market purchase by director Larsen (7,500 sh @ \$12.20, Sept 30) -
+  dated but genuinely positive; more recent real sales are modest
+  (director Ferguson, 8,675 sh @ \$13.22, Nov 11) and routine EVP
+  grant/withholding cycles (Vallejo). **Not a pick** - stale-20d-
+  window case, same discipline as prior instances (APP, TSN, CPAY).
+- **TSLA (Tesla) - a real, fresh, large move with no confirmed
+  catalyst, on below-average volume.** \$424.59, RSI 62.28, **+11.69%
+  /5d** (a real current-window move, not stale - 20d is +10.23%, so
+  both windows genuinely align), volume 0.69x (below average despite
+  the size of the move - a real, worth-noting soft point). A WebSearch
+  found no Dec-2026-dated news; the most recent real, dated items are
+  from March 2026 (stale), plus general analyst context (Wedbush's
+  Dan Ives at \$600, Morgan Stanley's Equal-Weight downgrade on
+  valuation - both old) and the real Delaware Supreme Court ruling
+  reinstating Musk's 2018 comp plan (also already-known, not fresh).
+  Insider: Musk's real, large option-exercise entry (303,960,630 sh
+  @ \$23.34, June 16) and a real 96,000,000-share disposal (April 21,
+  no price - likely a transfer, not confirmed as a market sale) are
+  both old; nothing fresh this week. 13F: Aspiring Ventures is a
+  real, small, recurring filer (Nov 12) - thin, standard proxy.
+  **Not a pick** - a real, clean-looking move that simply has no
+  confirmed explanation yet.
+- **SN (SharkNinja) - unchanged, still not a pick.** \$256.05, RSI
+  73.19 (even more extreme than yesterday), +10.13%/5d, +16.78%/20d,
+  volume 0.78x. Same real, now-over-a-month-old catalyst (Nov 4
+  beat+raise) and the same continuing, modest insider-selling cadence
+  logged yesterday - no new information. Not a pick.
+
+**No new stock picks today** - the four newly-deepened names all show
+real moves without a confirmed catalyst (the same "move without
+explanation" pattern logged for WTW/HPQ/BAX on 11-26), and SN
+continues unchanged. Yesterday's six picks (MU, AVGO, AMD, PANW,
+INTC, PLTR) remain the active real picks, unreversed.
+
+**Data gaps:** no order-book-imbalance signal for stocks; insufficient
+history for a 20/50 SMA crossover on any deepened ticker; `HOLX` and
+`SKYD.WS.US` both unpriceable. OKTA's and TSLA's fiscal-2027-quarter
+results (if any) weren't findable via WebSearch - real, open data
+gaps. 13F mentions stayed the known noisy proxy for all 4 names.
+Cross-check confirmed clean (see above).
+
+### Watch list
+
+- **Crypto's broken "universal bullish SMA" state** - BTC and ETH
+  have real, fresh, confirmed bearish crossovers; LINK and LTC have
+  also flipped; only SOL/XRP/ADA/SUI remain bullish-crossed for now -
+  watching whether the crash spreads to the holdouts.
+- **OKTA / PCG / TSLA (stocks)** - three real, volume/price-confirmed
+  moves today with no dated catalyst found for any of them.
+- **SN (SharkNinja)** - unchanged: a real, extended move on a now
+  over-a-month-old catalyst at an even more extreme RSI (73).
+
+### Bottom line
+
+A real, severe, broad crypto crash dominates today - every one of the
+8 pairs down 8-14%, tied to a real, dated, confirmed quantum-
+computing/encryption-security scare plus real ETF outflows and
+liquidations, with **BTC's RSI (21.65) setting a new all-time log-low**
+and both BTC and ETH posting fresh, confirmed bearish SMA crossovers -
+a fast unwind of just-yesterday's "all 8 pairs bullish" note. Real,
+worth naming: this hit on the same day the stock side continued its
+real AI-trade rally - a genuine divergence between asset classes
+driven by different real catalysts, not one market-wide event.
+Yesterday's six stock picks (**MU, AVGO, AMD, PANW, INTC, PLTR**)
+remain real and intact, with only normal day-to-day pullbacks. Four
+new real stock moves (**OKTA, PCG, TSLA**) and one continuing name
+(**SN**) all stay off today's picks - three for lack of a confirmed
+catalyst, one (PCG) as a familiar stale-20d-window case, and SN for
+being stale and overextended. No new real account activity - only
+residual settlement fees from yesterday's ANT sale. This is advisory
+context only, not investment advice presented as certain - verify
+independently before acting on anything above.
+
