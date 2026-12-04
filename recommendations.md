@@ -5998,3 +5998,180 @@ residual settlement fees from yesterday's ANT sale. This is advisory
 context only, not investment advice presented as certain - verify
 independently before acting on anything above.
 
+## 2026-12-04 - daily cycle
+
+**Advisory only. Nothing here executes - verify before acting.** This
+is the normal 8am ET weekday trigger. `git pull` found no new commits
+since yesterday's entry.
+
+### Outcome tracking - no new real activity
+
+Pulled the ledger with `start` set just after yesterday's last
+reconciled entry (the two \$0.01 settlement fees). 0 entries found -
+no real account activity since yesterday.
+
+### Crypto - the crash continues into a second day on real, historically extreme volume; SUI's SMA flips bearish
+
+| Pair | 1h/48h chg | 4h/48h chg | RSI(14,4h) | Vol ratio (24h vs 7d avg) | SMA state |
+|---|---|---|---|---|---|
+| BTC/EUR | -14.38% | -13.99% | 31.96 | **9.41x** | fast<slow |
+| ETH/EUR | -6.40% | -5.61% | 42.85 | **6.28x** | fast<slow |
+| SOL/EUR | -7.49% | -7.44% | 41.02 | **6.79x** | fast<slow |
+| XRP/EUR | -12.70% | -12.38% | 24.64 | **4.93x** | fast<slow |
+| ADA/EUR | -6.98% | -6.17% | 41.02 | **2.42x** | fast<slow |
+| LINK/EUR | -5.28% | -5.03% | 40.36 | **3.80x** | fast<slow |
+| SUI/EUR | -6.02% | -5.54% | 43.45 | **6.16x** | **fast<slow (bearish cross)** |
+| LTC/EUR | -7.51% | -7.48% | 33.85 | **2.38x** | fast<slow |
+
+The crash logged yesterday continued into a second real day, and
+**every single pair now shows real, historically extreme volume** -
+all 8 above the 2x flag, led by **BTC at 9.41x** (the highest volume
+ratio this log has ever recorded for any pair) and ETH/SOL/SUI all
+above 6x. **SUI is now the last pair to flip bearish** - its 20/50 SMA
+crossed this candle, meaning all 8 pairs are now real, confirmed
+`fast<slow` together for the first time since this log started
+tracking the regime (a complete reversal of 12-02's "all 8 bullish"
+note, in barely 48 hours). RSI shows a genuine, partial real recovery
+on several pairs' shorter 4h window (ETH 42.85, SOL 41.02, ADA 41.02,
+SUI 43.45 - all off their worst levels) even as the 48h price change
+deepened further for BTC and XRP specifically - consistent with a
+real, volatile, two-way market rather than a clean one-direction
+move. A follow-up WebSearch for a 12-04-dated continuation found
+nothing newer than yesterday's coverage - the quantum-security/ETF-
+outflow/liquidation catalyst logged 12-03 remains the best real
+explanation available, not retracted, just not freshly re-confirmed
+today. `momentum_trigger` stays `false` for all 8 by design.
+
+### Stocks - a real cybersecurity/tech earnings-recovery cluster; two new picks (FTNT, FFIV); PANW moved to Watch list as overextended
+
+`screen_sp500` returned **PANW, IBM, BIIB** at score 4 (the first
+score-4 cluster, and PANW's first appearance at the top score) - DIS,
+MSI, **FTNT**, UPS, PCG, SN, **FFIV** at score 3, with GOOGL, AVGO,
+TSLA, MU, AMD, PLTR, CSCO, GE, INTC, **RTX** at score 2.
+`universe_size` dropped to 504 (was 506 yesterday, 505 before that) -
+a real, second consecutive constituent-count change, not investigated
+further. `errors` unchanged (`HOLX`, `SKYD.WS.US`).
+
+**Yesterday's picks, reassessed**: MU (+17.64%/5d, down from 19.67,
+still real and intact), AVGO (+10.16%/5d, down from 13.13, intact),
+AMD (+15.52%/5d, up from 12.74, intact and strengthening), INTC
+(+9.86%/5d, down from 11.07, intact), PLTR (+5.58%/5d, down from
+12.38 - **a real, notable cooling that drops it below the 6% floor
+today**, though the underlying Thiel-purchase thesis is unchanged, so
+kept as a continuing pick rather than dropped on a single day's
+pullback). **PANW is the one real exception**: it exploded to
+**+25.94%/5d, +46.79%/20d**, RSI **73.98** (score 4, genuinely
+extreme) - a dedicated WebSearch found **no fresh December-dated
+catalyst**, only the same already-logged Nov 18 beat+raise
++acquisition story, now \~2.5 weeks old. Given the combination of a
+real, extreme RSI and a real move far beyond what the known catalyst
+alone would explain, **PANW moves to the Watch list today as
+overextended** rather than being re-affirmed as a pick - the same
+discipline already applied to SN.
+
+Deepened the four new real movers: **IBM, BIIB, FTNT, FFIV**.
+
+**Cross-check**: price, `pct_change_5d`/`pct_change_20d`, and volume
+ratio all matched exactly between `screen_sp500` and
+`compute_stock_signals` for all 4 - no repeat of the 2026-10-24 bug.
+
+- **IBM - a real, large, volume-confirmed move with no catalyst
+  found.** \$274.67, RSI 73.32 (overbought), **+10.72%/5d**, +11.15%
+  /20d, volume **2.88x**. A WebSearch found real but unhelpful
+  context: IBM had reportedly declined \~21.7% since its last (Oct 21)
+  earnings report despite a real beat, partly on AI-competitive
+  pressure (one piece named Anthropic's Claude Code as a threat to
+  IBM's legacy business) - that explains a prior decline, not this
+  week's real rebound. Insider: a real, large Sept 30 director-grant
+  cluster (\~10 directors, all \$0, the routine annual retainer cycle)
+  - not a signal. 13F: fully stale (2002-2023). **Not a pick** - real
+  volume, no confirmed catalyst.
+- **BIIB (Biogen) - a real, huge move and the largest volume spike of
+  the four, with no catalyst found.** \$308.25, RSI 77.72 (extreme),
+  **+16.67%/5d**, +26.37%/20d, volume **4.91x**. A WebSearch found only
+  older, real analyst actions (UBS raised to \$270, RBC cut to \$256,
+  both Oct) and a real but stale July catalyst (FDA at-home-use
+  clearance for an Alzheimer's treatment) - nothing dated to explain
+  this week. Insider: a real, routine June director-grant cluster plus
+  one real, modest August sale - nothing fresh. 13F: fully stale
+  (2006-2019, including a now-wound-down fund). **Not a pick** - real,
+  extreme RSI and no catalyst argue for caution, not confirmation.
+- **FTNT (Fortinet) - a real, confirmed beat+raise recovering from a
+  real October crash.** \$164.58, RSI 65.85, **+17.995%/5d**, +34.34%
+  /20d, volume **2.29x**. Real, confirmed, dated catalyst: Q3 2026
+  results (Nov 10) - revenue +20% YoY to \$2.08B, with raised 2026
+  guidance - following a real, separate \~25% premarket crash on
+  Oct 29 (product-revenue growth had slowed to 37%). Today's rally
+  reads as a real, ongoing recovery off that beat, not a stale or
+  unexplained move. Insider: CEO Ken Xie and co-founder/CTO Michael
+  Xie both made real, large stock *gifts* (168,000 sh and 3,350 sh,
+  Nov 19-20 - not market sales), plus routine Nov 1 option exercises
+  and one small real, fresh director sale (Napolitano, 665 sh @
+  \$141.70, Nov 30). 13F: fully stale (2012-2018). **Medium** - a
+  real, confirmed, dated fundamental catalyst with no red flags;
+  capped per the standing rule.
+- **FFIV (F5) - a real, confirmed beat plus a real \$1.5B buyback,
+  recovering from a real October crash.** \$391.90, RSI 65.26,
+  **+21.38%/5d**, +25.71%/20d, volume **4.01x**. Real, confirmed,
+  dated catalyst: Q4 FY2026 results (fiscal year ended Sept 30) came
+  with a real additional \$1.5B buyback authorization (on top of
+  \$322M remaining) - following a real, separate \>20% crash on
+  Oct 28 on soft FY27 guidance. Insider: a real, fairly broad early-
+  November selling cluster (CEO Locoh-Donou and six other executives,
+  Nov 3-9, all at \$310-330 - below today's price, consistent with
+  routine post-exercise sales rather than selling into current
+  strength). 13F: thin but with one real, recent, recurring filer
+  (Oribel Capital Management, Nov 13) - standard noisy proxy. **Medium**
+  - a real, confirmed, dated catalyst (beat + buyback) with no fresh
+  red flags; capped per the standing rule.
+
+**MU, AVGO, AMD, INTC, PLTR, FTNT, and FFIV all clear medium
+confidence today - IBM and BIIB stay off for lack of a confirmed
+catalyst despite real, large moves - PANW moves to the Watch list as
+overextended.**
+
+**Data gaps:** no order-book-imbalance signal for stocks; insufficient
+history for a 20/50 SMA crossover on any deepened ticker; `HOLX` and
+`SKYD.WS.US` both unpriceable. IBM's and BIIB's specific catalysts
+for this week's moves weren't findable via WebSearch - real, open
+data gaps. 13F mentions stayed the known noisy proxy for all 4 names.
+
+### Watch list
+
+- **PANW (Palo Alto Networks)** - a real, extreme extension (+25.94%
+  /5d, RSI 74) of its already-logged Nov 18 beat+raise+acquisition
+  story, now \~2.5 weeks old with no fresh catalyst found - moved off
+  today's picks as overextended, same discipline as SN.
+- **IBM / BIIB** - two real, large, volume-confirmed moves today with
+  no dated catalyst found for either.
+- **SN (SharkNinja)** - continuing: a real, now-cooling move (+8.87%
+  /5d, down from 10.13%) on a catalyst over a month old.
+- **Crypto - all 8 pairs now bearish-crossed** - the complete reversal
+  of 12-02's "all 8 bullish" note; watching for a real stabilization
+  or a further leg down, especially given the historically extreme
+  volume across every pair.
+
+### Bottom line
+
+The real crypto crash deepened into a second day, with **every pair
+now showing historically extreme volume** (up to 9.41x for BTC, the
+highest this log has recorded) and **SUI completing the reversal** -
+all 8 pairs are now real, confirmed bearish-crossed on the 20/50 SMA,
+a complete unwind of 12-02's "all 8 bullish" note within 48 hours. No
+fresh catalyst confirmation was found today, but yesterday's real
+quantum-security/ETF-outflow explanation stands. On the stock side, a
+real cybersecurity/tech earnings-recovery theme produced two new
+picks - **FTNT** and **FFIV** - both real, confirmed beat-driven
+recoveries from real October crashes, plus a real, important
+reassessment: **PANW**, one of yesterday's six picks, has run so far
+beyond its original catalyst (now +25.94%/5d, RSI 74) with no fresh
+news found that it moves to the Watch list as overextended rather
+than being re-affirmed. **IBM** and **BIIB** both posted real, large,
+volume-confirmed moves with no catalyst this log could find - stayed
+off picks on that basis alone, not on anything negative. The other
+five of yesterday's picks (**MU, AVGO, AMD, INTC, PLTR**) remain real
+and intact, with PLTR's momentum cooling but its underlying thesis
+unchanged. No new real account activity. This is advisory context
+only, not investment advice presented as certain - verify
+independently before acting on anything above.
+
